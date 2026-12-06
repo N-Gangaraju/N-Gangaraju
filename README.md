@@ -21,8 +21,6 @@ I'm an aspiring Software Developer from Hyderabad, Telangana, India, passionate 
 
 ### 🚀 Featured Projects
 
-### 🚀 Featured Projects
-
 #### 🛒 RazzStock – Full-Stack E-Commerce Platform
 **Tech Stack:** Java | Spring Boot | Spring Security | React | MySQL | JWT | REST APIs
 
